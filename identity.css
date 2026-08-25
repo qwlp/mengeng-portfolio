@@ -27,6 +27,15 @@
   filter: none;
 }
 
+.hero-portrait {
+  display: grid;
+  justify-items: center;
+}
+
+.hero-portrait img {
+  max-height: 610px;
+}
+
 .hero-portrait span {
   display: block;
   margin-top: 12px;
