@@ -1,9 +1,19 @@
 :root {
-  --acid: #2563ff;
+  --acid: #1f4168;
 }
 
 .brand span {
   color: var(--acid);
+}
+
+.hero-tape {
+  background: var(--acid);
+  color: #fff;
+}
+
+.project-image span,
+.contact-row a span {
+  color: #fff;
 }
 
 .hero {
